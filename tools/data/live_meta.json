@@ -1,10 +1,10 @@
 {
- "quote_time": "2026-11-26 13:30",
- "gen_time": "2026-11-27 04:00",
+ "quote_time": "2026-11-27 13:30",
+ "gen_time": "2026-11-28 00:55",
  "phase": "休市（報價為前一交易日收盤）",
- "base_date": "2026-11-26",
+ "base_date": "2026-11-27",
  "alerts": 4,
  "source": "玩股網",
- "lag_min": 870,
+ "lag_min": 685,
  "delayed": false
 }
