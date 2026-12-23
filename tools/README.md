@@ -60,7 +60,7 @@ python verify_rwd.py          # RWD 四寬度必須全過
 python finalize.py            # 檢查 → 首頁 → COMMIT_MSG（順序已內建）
 ```
 
-**不要自己 `git commit`／`push`** —— 由使用者雙擊「建立Commit.bat」處理。
+**跑完 `build_live.py` 之後接著執行「建立Commit.bat」建立 commit；`git push` 一律不自己跑**（報告守則.md 第 0 節硬規定三）。
 
 ---
 
